@@ -15,11 +15,17 @@ Các bản theo số phiên bản: thư mục [`downloads/`](downloads)
 Cài hàng loạt không hiện bảng: `PrintFlowStudio_Setup_x.y.z.exe /S`  
 Gỡ cài đặt: **Control Panel › Programs › PrintFlow Studio**.
 
-## Có gì mới — 2.9.0 (28/11/2026)
-- **Giao diện mới cho tất cả module**: khối nổi, tiêu đề có thanh cam, ô nhập chìm, nút cam phát sáng (giống Sticker Layout Pro).
-- **Sticker Layout Pro – chế độ Nhiều hình**: chọn nhiều mẫu khác nhau, mỗi mẫu dàn kín một tờ, xếp theo đường viền thật và xoay nhiều góc (Không xoay · 0°/180° · Bước 90° · Tự do) để được nhiều tem nhất.
-- **Sticker Layout Pro – khung cố định 400×600** (10×15 dọc), cuộn lên xuống, các mục không còn nhảy hay chồng nhau; ẩn Thông tin đơn hàng; xem trước tờ dàn cho mọi kiểu dàn; Line đen · Ốc xén · Đánh số trang trên một hàng, mặc định tắt.
-- Sau khi cài: **tắt hẳn Illustrator rồi mở lại** để nhận khung panel mới.
+## Có gì mới — 3.1.0 (28/11/2026)
+- **Sửa lỗi chồng tem trong Sticker Layout Pro**: tem có ảnh/hình trong clipping mask kèm viền trắng, đường cắt, viền offset nằm ngoài mask giờ được tính đúng khổ thật → không còn bị xếp chồng lên nhau, ở mọi kiểu dàn (Thẳng, 1 dao, So le, Nhiều hình).
+- **So le** chỉ ép hàng kiểu tổ ong khi tem thật sự tròn/ellipse (hoặc hình thoi); tem hình khác giữ nguyên chiều cao hàng.
+- Nhiều hình: tính cả độ dày nét đường cắt.
+
+### 2.9.0
+- **Giao diện mới cho tất cả module**: khối nổi, tiêu đề có thanh cam, ô nhập chìm, nút cam phát sáng.
+- **Sticker Layout Pro – chế độ Nhiều hình**: mỗi mẫu dàn kín một tờ, xếp theo đường viền thật, xoay nhiều góc (Không xoay · 0°/180° · Bước 90° · Tự do).
+- **Sticker Layout Pro – khung cố định 400×600** (10×15 dọc), cuộn được; ẩn Thông tin đơn hàng; xem trước tờ dàn cho mọi kiểu dàn; Line đen · Ốc xén · Đánh số trang trên một hàng, mặc định tắt.
+
+Sau khi cài: **tắt hẳn Illustrator rồi mở lại**.
 
 ## Cập nhật
 Trong PrintFlow Studio bấm nút **bánh răng › Kiểm tra cập nhật**. Chỉ kiểm tra khi người dùng bấm.
