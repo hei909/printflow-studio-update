@@ -1,12 +1,14 @@
 {
-  "version": "2.5.0",
-  "date": "2026-11-14",
+  "version": "2.9.0",
+  "date": "2026-11-28",
   "notes": [
-    "Panel không còn chạy ngầm: chỉ làm việc với Illustrator khi bạn đang dùng (rê chuột / bấm vào panel) — hết đơ Illustrator",
-    "Áp dụng cho Sticker Layout Pro, Step & Repeat, Convert JPG, Xếp hình tiết kiệm, Đặt ốc cắt xén, Tạo đường cắt 1 dao và PrintFlow Studio"
+    "Sticker Layout Pro: mục Xem trước & kết quả và Đối tượng nằm cạnh nhau trên một hàng, gọn hơn.",
+    "Sticker Layout Pro: panel cố định 400×600, cuộn được; ẩn Thông tin đơn hàng; xem trước cho mọi kiểu dàn; Đầu ra mặc định tắt.",
+    "Sticker Layout Pro: chế độ Nhiều hình — mỗi mẫu dàn kín một tờ, xếp theo hình thật, xoay nhiều góc.",
+    "Giao diện mới cho tất cả module."
   ],
-  "url": "https://raw.githubusercontent.com/hei909/printflow-studio-update/main/downloads/PrintFlowStudio_Setup_2.5.0.exe",
+  "url": "https://raw.githubusercontent.com/hei909/printflow-studio-update/main/downloads/PrintFlowStudio_Setup_2.9.0.exe",
   "page": "https://github.com/hei909/printflow-studio-update#readme",
-  "size": 475522,
-  "sha256": "a56267f05369e7b8f9735b557488bca62ad81f244c5ea96ed25ab9e7e8068120"
+  "size": 495534,
+  "sha256": "5c0f92f5dbd9bce21545bcfc7d3bbe39ec6ec1b06be92e415c718714559b8047"
 }

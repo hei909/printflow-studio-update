@@ -15,6 +15,12 @@ Các bản theo số phiên bản: thư mục [`downloads/`](downloads)
 Cài hàng loạt không hiện bảng: `PrintFlowStudio_Setup_x.y.z.exe /S`  
 Gỡ cài đặt: **Control Panel › Programs › PrintFlow Studio**.
 
+## Có gì mới — 2.9.0 (28/11/2026)
+- **Giao diện mới cho tất cả module**: khối nổi, tiêu đề có thanh cam, ô nhập chìm, nút cam phát sáng (giống Sticker Layout Pro).
+- **Sticker Layout Pro – chế độ Nhiều hình**: chọn nhiều mẫu khác nhau, mỗi mẫu dàn kín một tờ, xếp theo đường viền thật và xoay nhiều góc (Không xoay · 0°/180° · Bước 90° · Tự do) để được nhiều tem nhất.
+- **Sticker Layout Pro – khung cố định 400×600** (10×15 dọc), cuộn lên xuống, các mục không còn nhảy hay chồng nhau; ẩn Thông tin đơn hàng; xem trước tờ dàn cho mọi kiểu dàn; Line đen · Ốc xén · Đánh số trang trên một hàng, mặc định tắt.
+- Sau khi cài: **tắt hẳn Illustrator rồi mở lại** để nhận khung panel mới.
+
 ## Cập nhật
 Trong PrintFlow Studio bấm nút **bánh răng › Kiểm tra cập nhật**. Chỉ kiểm tra khi người dùng bấm.
 Panel đọc file [`latest.json`](latest.json) trong repo này để biết bản mới nhất.
