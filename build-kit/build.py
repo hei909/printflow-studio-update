@@ -15,6 +15,10 @@ sub(HUB + "/js/version.js", r'PRINTFLOW_VERSION = "[\d.]+"', 'PRINTFLOW_VERSION 
 sub(HUB + "/index.html", r"PrintFlow Studio • v[\d.]+</h1>", "PrintFlow Studio • v%s</h1>" % short)
 sub(HUB + "/index.html", r"<small>PrintFlow Studio v[\d.]+</small>", "<small>PrintFlow Studio v%s</small>" % short)
 sub(HUB + "/CSXS/manifest.xml", r'(ExtensionBundleVersion|Version)="\d+\.\d+\.\d+"', r'\1="%s"' % ver, 2)
+# 1b. anti-tamper: signed list of every module file (ProductionHub/integrity.json + .sig)
+from sign_release import write_integrity, sign_update
+nfiles, nmods = write_integrity(EXT, ver)
+print("signed integrity list: %d files, %d modules" % (nfiles, nmods))
 # 2. what's new page (UTF-16 LE with BOM for NSIS)
 mods = sorted(d for d in os.listdir(EXT) if os.path.isdir(os.path.join(EXT, d)))
 os.makedirs("build", exist_ok=True); os.makedirs("out", exist_ok=True)
@@ -45,5 +49,6 @@ info = {"version": ver, "date": datetime.date.today().isoformat(), "notes": note
         "url": "https://raw.githubusercontent.com/hei909/printflow-studio-update/main/downloads/PrintFlowStudio_Setup_%s.exe" % ver,
         "page": "https://github.com/hei909/printflow-studio-update#readme",
         "size": len(data), "sha256": hashlib.sha256(data).hexdigest()}
+sign_update(info)   # the updater refuses any update whose info is not signed by Mr. Haii's key
 json.dump(info, open("out/latest.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 print(json.dumps(info, ensure_ascii=False, indent=2))

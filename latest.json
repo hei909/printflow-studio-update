@@ -1,14 +1,22 @@
 {
-  "version": "3.1.0",
-  "date": "2026-11-28",
+  "version": "3.11.0",
+  "date": "2026-11-29",
   "notes": [
-    "Sửa lỗi chồng tem ở Sticker Layout Pro: khổ tem tính cả viền trắng / đường cắt / viền offset nằm ngoài clipping mask ở mọi kiểu dàn (Thẳng, 1 dao, So le, Nhiều hình).",
-    "So le chỉ ép hàng kiểu tổ ong khi tem thật sự tròn/ellipse; tem hình khác không còn bị chồng.",
-    "Nhiều hình: tính cả độ dày nét đường cắt.",
-    "Giao diện mới cho tất cả module; Sticker Layout Pro: Nhiều hình, khung cố định 400×600, xem trước cho mọi kiểu dàn."
+    "Sticker Layout Pro: cột thông số bên phải chữ to hơn, khung xem trước bên trái nhỏ lại cho dễ nhìn.",
+    "Kỷ yếu tiêu chuẩn, Photobook gáy phụ, Sticker Layout Pro: giao diện gọn cho màn hình Full HD; xem trước lớn bên trái, toàn bộ thông số bên phải (panel hẹp tự xếp 1 cột).",
+    "Outline phong bì: khung xem trước khuôn to bên trái, toàn bộ thông số bên phải.",
+    "Step & Repeat: '2 mặt' giữ nguyên chiều như mặt trước (Không xoay thì mặt sau cũng không xoay, đảo trái↔phải); '2 mặt 180°' quay mặt sau 180° (đảo trên↔dưới).",
+    "Tạo ốc cắt: giao diện mới gọn và dễ nhìn — xem trước trực tiếp, bấm vào từng dấu để bật/tắt, nhớ thông số lần trước.",
+    "Tạo ốc cắt: thêm Bleed — ốc nằm đúng đường cắt, luôn cách mép hình một khoảng, không đè lên hình.",
+    "Tạo ốc cắt: luôn tạo trên layer hiện tại (bỏ mục chọn layer); Group 'Ốc + vùng chọn' đã hoạt động đúng.",
+    "Bảo vệ chống chỉnh sửa: mọi file của PrintFlow và các module được ký bằng khóa của Mr. Haii; module nào bị sửa sẽ không mở và báo cài lại.",
+    "Cập nhật an toàn: chỉ cài bản có chữ ký hợp lệ của Mr. Haii (chặn bản giả).",
+    "Sửa lỗi nút Tải & cài đặt ở một số máy: máy chủ dự phòng, tự tải lại khi hỏng, báo rõ khi Windows/diệt virus chặn.",
+    "Sticker Layout Pro: khổ tem tính cả viền / đường cắt ngoài clipping mask — không còn chồng tem."
   ],
-  "url": "https://raw.githubusercontent.com/hei909/printflow-studio-update/main/downloads/PrintFlowStudio_Setup_3.1.0.exe",
+  "url": "https://raw.githubusercontent.com/hei909/printflow-studio-update/main/downloads/PrintFlowStudio_Setup_3.11.0.exe",
   "page": "https://github.com/hei909/printflow-studio-update#readme",
-  "size": 496809,
-  "sha256": "a04de568e58fbb9021c222db5f2a7c940ad630d2fcdfb53f2bc0c3d237d39814"
+  "size": 513622,
+  "sha256": "e1b1843885c7cf9ffc0e52b6443e1337c989b63a1e940125243459a56f70f4cc",
+  "sig": "SpGspjN6P2uTAd00LDT+KNcvGJL2WiAKJodDMiMnBMwEo5C8nzHbnwhTdr18Q8kRB+F5KvwTIlAzn+EB5Gc43wFIBq90IVIDb72hUMtq05GTWWWEMCyTAQahOh1VkHOGkYgGgulVEN3nB0QBe4oZ1tL3KWb6whKfYFgKzKLqNW6MEkV+fqWmGS2PqGDK4AHdgHphmR297UIMY0xlThWRUC81yaV+vXOyRP2pBQyDWdrV9LUHAkR3CM11hWsYXzAy4Wk6GQV2QUhutAzekJD+Om1DtsTFXBsh3qiGmKTFYPYD9JXzpzoiXbnkPSBqHnWdWlb28oZPi9I4pP6T2M9lQSMdW+T0YpLylRwS4hJNtXNAwwgEQzUAbhaFFRDLUmOBhHSbiXjcrBTzOxWqvItdizQQyBVOX5GMl/eJD/txZ/euM9uJXecaHws/oluXflImAc/BuguE12Y4DbL4Fd3r7clzazKgaCvuep5qiy/PP4bmTT2oUrb+3sl6K7MvDzkj"
 }

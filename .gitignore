@@ -1,0 +1,5 @@
+keys/
+*.pem
+!build-kit/printflow_signing_public.pem
+__pycache__/
+*.key
