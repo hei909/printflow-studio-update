@@ -15,7 +15,10 @@ Các bản theo số phiên bản: thư mục [`downloads/`](downloads)
 Cài hàng loạt không hiện bảng: `PrintFlowStudio_Setup_x.y.z.exe /S`  
 Gỡ cài đặt: **Control Panel › Programs › PrintFlow Studio**.
 
-## Có gì mới — 3.11.0 (29/11/2026)
+## Có gì mới — 3.15.0 (03/12/2026)
+- **Nút XUẤT FILE SAGA** trên PrintFlow: bấm là hiện hộp lưu kiểu mới của Windows (tự đặt tên theo file đang mở, nhớ thư mục lần trước), rồi tự xuất file cắt `.plt` qua nút **S** của Saga — không còn hộp lưu kiểu cũ. Nếu bảng Saga chưa mở sẽ tự mở. Xuất xong báo dung lượng file. *(Cần cài sẵn plugin Saga; Saga chỉ lưu được vào thư mục không dấu — tên file có dấu được tự bỏ dấu.)*
+
+### 3.11.0
 - **Giao diện xem trước bên trái · thông số bên phải** cho Sticker Layout Pro, Kỷ yếu tiêu chuẩn, Photobook gáy phụ và Outline phong bì (kéo panel rộng ra; panel hẹp tự xếp 1 cột như cũ). Gọn hơn cho màn hình Full HD.
 - **Tạo ốc cắt**: giao diện mới, xem trước trực tiếp (bấm từng dấu để bật/tắt); thêm **Bleed** — ốc nằm đúng đường cắt và luôn cách mép hình; luôn tạo trên **layer hiện tại**; Group "Ốc + vùng chọn" đã chạy đúng; nhớ thông số lần trước.
 - **Step & Repeat**: "2 mặt" giữ nguyên chiều như mặt trước (Không xoay thì mặt sau cũng không xoay, đảo trái↔phải); "2 mặt 180°" quay mặt sau 180° (đảo trên↔dưới).
